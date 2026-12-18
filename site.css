@@ -229,6 +229,7 @@ article.read .rvid a:hover{border-color:#31567a}
 article.read .text{border-top:1px solid var(--line); padding-top:26px}
 article.read .text p{margin:0 0 18px; font-size:18px; line-height:2.05; color:#dde9f4}
 article.read .text h2{font-size:20px; margin:34px 0 12px; color:var(--sand); font-weight:800}
+article.read .text .sep{text-align:center; color:#c9963f; letter-spacing:14px; font-size:14px; margin:34px 0 24px}
 article.read .text .byline{color:var(--muted); font-size:15px; margin:0 0 18px}
 article.read .rend{margin-top:34px; border-top:1px solid var(--line); padding-top:22px}
 article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
