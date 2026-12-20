@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emad3452012-ai.github.io/hikayat-mawraa/sitemap.xml
