@@ -237,7 +237,7 @@ article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
   article.read .text p{font-size:17px; line-height:2}
   .adultbox{padding:16px 18px}
   .banner .eyebrow{max-width:100%; line-height:1.7; font-size:11.5px; padding:5px 11px}
-  nav.tabs{width:100%; margin:0; overflow:visible; flex-wrap:nowrap; gap:2px; justify-content:space-between}
+  nav.tabs{width:100%; margin:0; overflow:visible; flex-wrap:wrap; gap:6px; justify-content:center}
   nav.tabs a{padding:6px 7px; font-size:12px}
   .stats{grid-template-columns:repeat(2,1fr)}
 }
