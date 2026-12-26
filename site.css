@@ -203,6 +203,9 @@ footer .chans{max-width:520px}
 
 .banner .eyebrow span[dir="ltr"]{white-space:nowrap}
 
+.slug{color:var(--muted); font-size:14px; margin:34px 0 12px; padding-inline-start:11px; border-inline-start:3px solid #2a4763; line-height:1.7}
+@media (max-width:560px){.slug{font-size:13.5px}}
+
 /* ---------- story cover ---------- */
 .cover{margin:0 auto 24px; max-width:560px}
 .cover img{display:block; width:100%; height:auto; border-radius:16px; border:1px solid var(--line); box-shadow:0 10px 30px rgba(0,0,0,.35)}
