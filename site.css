@@ -203,6 +203,10 @@ footer .chans{max-width:520px}
 
 .banner .eyebrow span[dir="ltr"]{white-space:nowrap}
 
+/* ---------- story cover ---------- */
+.cover{margin:0 auto 24px; max-width:560px}
+.cover img{display:block; width:100%; height:auto; border-radius:16px; border:1px solid var(--line); box-shadow:0 10px 30px rgba(0,0,0,.35)}
+
 /* ---------- story cards ---------- */
 .scards{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px}
 .scard{display:flex; flex-direction:column; gap:9px; background:var(--card); border:1px solid var(--line);
