@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hikayat-mawraa.pages.dev/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://hikayat-mawraa.pages.dev/social</loc>
@@ -94,6 +94,18 @@
   </url>
   <url>
     <loc>https://hikayat-mawraa.pages.dev/story-thaman-al-gram</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://hikayat-mawraa.pages.dev/story-haris-al-zilal-fi-teba</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://hikayat-mawraa.pages.dev/story-al-beit-elli-baa-bab</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://hikayat-mawraa.pages.dev/story-arousa-al-fustan</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
