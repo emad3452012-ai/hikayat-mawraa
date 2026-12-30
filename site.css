@@ -266,3 +266,8 @@ article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
   .scard--cover{grid-template-columns:1fr}
   .scard--cover .ccover{max-width:200px}
 }
+
+/* two-column grid for cover cards (same as /social) */
+@media (min-width:721px){
+  .scards--social{grid-template-columns:repeat(2,1fr)}
+}
