@@ -271,3 +271,5 @@ article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
 @media (min-width:721px){
   .scards--social{grid-template-columns:repeat(2,1fr)}
 }
+
+.morelink{margin:16px 0 0}
