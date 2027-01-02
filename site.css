@@ -278,3 +278,7 @@ article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
 /* banner card (wide cover on top) */
 .scard--banner .bcover{display:block; margin:0 0 4px}
 .scard--banner .bcover img{display:block; width:100%; height:auto; border-radius:10px; border:1px solid var(--line)}
+
+/* related stories block at the end of a story page */
+.more{margin:34px 0 8px}
+.more h2{font-size:22px; margin:0 0 14px}
