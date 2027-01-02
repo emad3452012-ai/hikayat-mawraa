@@ -274,3 +274,7 @@ article.read .rend p{margin:0 0 12px; color:var(--muted); font-size:14px}
 }
 
 .morelink{margin:16px 0 0}
+
+/* banner card (wide cover on top) */
+.scard--banner .bcover{display:block; margin:0 0 4px}
+.scard--banner .bcover img{display:block; width:100%; height:auto; border-radius:10px; border:1px solid var(--line)}
